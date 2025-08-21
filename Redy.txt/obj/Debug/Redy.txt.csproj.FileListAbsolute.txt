@@ -1,0 +1,11 @@
+C:\Users\ASUser\Desktop\Redy.txt\obj\Debug\Redy.txt.csproj.AssemblyReference.cache
+C:\Users\ASUser\Desktop\Redy.txt\obj\Debug\Redy.txt.Form1.resources
+C:\Users\ASUser\Desktop\Redy.txt\obj\Debug\Redy.txt.Properties.Resources.resources
+C:\Users\ASUser\Desktop\Redy.txt\obj\Debug\Redy.txt.csproj.GenerateResource.cache
+C:\Users\ASUser\Desktop\Redy.txt\obj\Debug\Redy.txt.csproj.CoreCompileInputs.cache
+C:\Users\ASUser\Desktop\Redy.txt\bin\Debug\Redy.txt.exe.config
+C:\Users\ASUser\Desktop\Redy.txt\bin\Debug\Redy.txt.exe
+C:\Users\ASUser\Desktop\Redy.txt\bin\Debug\Redy.txt.pdb
+C:\Users\ASUser\Desktop\Redy.txt\obj\Debug\Redy.txt.exe
+C:\Users\ASUser\Desktop\Redy.txt\obj\Debug\Redy.txt.pdb
+C:\Users\ASUser\Desktop\Redy.txt\obj\Debug\Redy.txt.exe.config
